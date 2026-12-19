@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Disclaimer from "@/components/Disclaimer";
 
 export const metadata = {
@@ -28,8 +29,16 @@ export default function AboutPage() {
       </h1>
 
       <div className="mt-8 grid gap-8 md:grid-cols-[280px_1fr]">
-        {/* TODO: real doctor photo pending — never substitute a stock/generic photo for this */}
-        <div className="aspect-[4/5] w-full rounded-2xl bg-leaf-200/60" aria-hidden />
+        <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-leaf-200/60">
+          <Image
+            src="/images/about/dr-gyanesh-sharma.jpg"
+            alt="Dr. Gyanesh Sharma, BHMS"
+            fill
+            sizes="(min-width: 768px) 280px, 100vw"
+            className="object-cover"
+            priority
+          />
+        </div>
 
         <div className="text-ink/85">
           <p>
