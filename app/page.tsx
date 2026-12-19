@@ -117,7 +117,15 @@ export default function Home() {
       {/* About preview */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
         <div className="grid gap-8 md:grid-cols-2 md:items-center">
-          <div className="aspect-[4/3] w-full rounded-2xl bg-leaf-200/60" aria-hidden />
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-leaf-200/60">
+            <Image
+              src="/images/about/dr-gyanesh-sharma-home.jpg"
+              alt="Dr. Gyanesh Sharma, BHMS"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
           <div>
             <h2 className="font-heading text-2xl font-semibold text-forest-800">
               About Dr. Gyanesh Sharma
