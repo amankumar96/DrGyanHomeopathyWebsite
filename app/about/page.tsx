@@ -52,10 +52,7 @@ export default function AboutPage() {
             skin conditions, lifestyle-related concerns, and seasonal infections, alongside
             general homeopathic consultations across a wide range of conditions.
           </p>
-          <p className="mt-4">
-            {/* TODO: registration number — never invent; add only once the clinic provides it */}
-            Registration number: to be confirmed with the clinic.
-          </p>
+          <p className="mt-4">Registration number: CCH-1774</p>
         </div>
       </div>
 
