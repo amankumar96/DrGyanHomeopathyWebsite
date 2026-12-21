@@ -7,7 +7,10 @@ import { useMemo, useRef, useState } from "react";
 import Fuse from "fuse.js";
 import type { DiseaseCategoryMenuItem, DiseaseSearchIndexItem } from "@/lib/content";
 
-const NAV_LINKS_AFTER_DISEASES = [{ href: "/blog", label: "Latest News" }];
+const NAV_LINKS_AFTER_DISEASES = [
+  { href: "/classic-homeopathy", label: "Classic Homeopathy" },
+  { href: "/blog", label: "Latest News" },
+];
 
 const CATEGORY_ICONS: Record<string, string> = {
   "Skin & Hair": "/images/icons/category-skin-hair.png",
