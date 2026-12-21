@@ -312,6 +312,12 @@ export default function Header({
           >
             🔍
           </Link>
+          <a
+            href="tel:+919871190713"
+            className="rounded-full border border-forest-600 px-4 py-2 text-sm font-semibold text-forest-600 transition-colors hover:bg-leaf-100"
+          >
+            Call Now
+          </a>
           <Link
             href="/contact"
             className="rounded-full bg-forest-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-forest-800"
@@ -426,6 +432,13 @@ export default function Header({
           >
             🔍 Search
           </Link>
+          <a
+            href="tel:+919871190713"
+            className="mt-2 rounded-full border border-forest-600 px-4 py-2 text-center text-sm font-semibold text-forest-600"
+            onClick={closeMobileMenu}
+          >
+            Call Now
+          </a>
           <Link
             href="/contact"
             className="mt-2 rounded-full bg-forest-600 px-4 py-2 text-center text-sm font-semibold text-white"
